@@ -88,6 +88,15 @@ main section + section { border-top: 1px solid var(--line); }
 .scale { display: flex; align-items: center; gap: 10px; font-size: 0.9rem; color: var(--muted); }
 .scale .bar { flex: 1 1 auto; height: 10px; border-radius: 5px; background: linear-gradient(90deg, #A50026, #F46D43, #FEE08B, #A6D96A, #1A9850); }
 
+.live { margin-top: 18px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.live h2 { font-size: clamp(1.15rem, 3.5vw, 1.35rem); margin-bottom: 4px; }
+.live p { margin: 0 0 12px; }
+.live .btn { background: var(--accent); color: var(--accent-ink); }
+.live .btn:hover { color: var(--accent-ink); }
+.live .btn.ghost { background: transparent; color: var(--accent); border: 2px solid var(--accent); }
+.live .btn.ghost:hover { color: var(--accent); }
+.live .tip { font-size: 0.92rem; color: var(--muted); margin: 12px 0 0; }
+
 .more { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 .more figure { margin: 0; }
 .more a.img { display: block; background: #FFFFFF; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
@@ -138,6 +147,16 @@ footer p { margin: 0 0 6px; }
         <div class="scale"><span>Weakest</span><span class="bar" aria-hidden="true"></span><span>Strongest</span></div>
         <p><b>Reading it:</b> green is the strongest growth in this field and red the weakest. Paler patches inside a block are where growth is thinner. Solid red at the edges is bare road, not vines.</p>
         <p>The map shows where to look. You and your PCA or crop adviser walk those spots and decide what they mean.</p>
+      </div>
+
+      <div class="live" id="live">
+        <h2>Explore the live map</h2>
+        <p>The same vineyard at full detail. Zoom in to single vines, measure rows and switch layers. It opens in your browser, with nothing to install.</p>
+        <div class="btns">
+          <a class="btn" href="https://cloud2.webodm.net/public/task/483bfc9e-7608-40a8-84ce-df63c879ceb5/map/" target="_blank" rel="noopener">Open the vigor map</a>
+          <a class="btn ghost" href="https://cloud2.webodm.net/public/task/c7bb9a17-c369-4cdf-9a3e-8c752e026ae9/map/" target="_blank" rel="noopener">Open the photo and elevation map</a>
+        </div>
+        <p class="tip">On the vigor map, tap the leaf icon (Plant Health) at the top right to switch on the vigor colors.</p>
       </div>
     </div>
   </section>
